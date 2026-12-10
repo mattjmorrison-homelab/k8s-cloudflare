@@ -15,7 +15,7 @@ spec:
       restartPolicy: Never
       containers:
         - name: bootstrap
-          image: alpine:3.20
+          image: alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc # 3.20
           command: ["/bin/sh", "/scripts/bootstrap.sh"]
           env:
             - name: OPENBAO_ADDR
